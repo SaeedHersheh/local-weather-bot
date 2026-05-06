@@ -1,4 +1,4 @@
-This is a Python-based chatbot I built using Streamlit. It doesn't use any expensive APIs or LLMs—instead, it uses a custom keyword-scoring system to figure out what the user is asking about.
+This is a Python-based chatbot I built using Streamlit. It doesn't use any APIs or LLMs instead, it uses a custom keyword-scoring system to figure out what the user is asking about.
 
 ## How it Works
 
